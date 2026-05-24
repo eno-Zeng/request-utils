@@ -1,0 +1,41 @@
+{
+  "name": "request-utils",
+  "version": "0.1.0",
+  "description": "A collection of common JavaScript utility functions",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "docs": "typedoc src/index.ts --out docs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "utils",
+    "utilities",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typedoc": "^0.28.19",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.7"
+  },
+  "dependencies": {
+    "axios": "^1.16.1"
+  }
+}
